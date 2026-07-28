@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kadali Harsha Kumar | AI & ML Portfolio</title>
+    <meta name="description" content="Personal portfolio of Kadali Harsha Kumar, an Artificial Intelligence & Machine Learning student and developer. Exploring Python, Web Development, and AI.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for additional icons if needed -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress-container">
+        <div id="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Background Canvas for Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Background Floating Light Orbs -->
+    <div class="background-orb orb-1"></div>
+    <div class="background-orb orb-2"></div>
+    <div class="background-orb orb-3"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-accent">&lt;</span>KHK<span class="logo-accent">.AI /&gt;</span>
+            </a>
+            <button class="mobile-nav-toggle" aria-label="Toggle Navigation" aria-expanded="false" id="mobile-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="section-container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="hero-badge"><i class="fa-solid fa-microchip"></i> Future AI/ML Engineer</span>
+                    </div>
+                    <h1 class="hero-title">Kadali Harsha Kumar</h1>
+                    <h2 class="hero-subtitle">
+                        <span class="typing-text-wrapper">
+                            <span id="typing-text"></span><span class="typing-cursor">|</span>
+                        </span>
+                    </h2>
+                    <p class="hero-description">
+                        Passionate about Python, Web Development, and Artificial Intelligence. I enjoy learning new technologies and continuously improving my programming and problem-solving skills.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary"><span class="btn-glow"></span><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+                        <a href="#" class="btn btn-secondary" id="download-resume-btn"><i class="fa-solid fa-download"></i> Download Resume</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="profile-wrapper">
+                        <div class="profile-glow-ring"></div>
+                        <div class="profile-image-container">
+                            <img src="assets/Nani.png" alt="Kadali Harsha Kumar" class="profile-img">
+                        </div>
+                        <!-- Tech Orbits -->
+                        <div class="tech-orbit orbit-1">
+                            <div class="orbit-icon"><i class="fa-brands fa-python"></i></div>
+                        </div>
+                        <div class="tech-orbit orbit-2">
+                            <div class="orbit-icon"><i class="fa-brands fa-js"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down-hint">
+                <a href="#about">
+                    <span>Scroll Down</span>
+                    <i class="fa-solid fa-chevron-down animated-bounce"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-pre-title">Get To Know Me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="about-card-glow"></div>
+                        <div class="about-content">
+                            <div class="about-icon-box">
+                                <i class="fa-solid fa-user-astronaut"></i>
+                            </div>
+                            <p class="about-text">
+                                Hello! I'm <strong>Kadali Harsha Kumar</strong>, a first-year Diploma student specializing in <strong>Artificial Intelligence and Machine Learning (AI & ML)</strong> at <strong>Pydah Polytechnic College</strong>.
+                            </p>
+                            <p class="about-text">
+                                I have a strong interest in programming, web development, and emerging AI technologies. Currently, I'm learning Python, HTML, CSS, JavaScript, SQL, Git, and GitHub while improving my technical and problem-solving skills every day.
+                            </p>
+                            <div class="about-meta-grid">
+                                <div class="about-meta-item">
+                                    <span class="meta-label">Location:</span>
+                                    <span class="meta-value">Andhra Pradesh, India</span>
+                                </div>
+                                <div class="about-meta-item">
+                                    <span class="meta-label">College:</span>
+                                    <span class="meta-value">Pydah Polytechnic College</span>
+                                </div>
+                                <div class="about-meta-item">
+                                    <span class="meta-label">Specialization:</span>
+                                    <span class="meta-value">AI & ML</span>
+                                </div>
+                                <div class="about-meta-item">
+                                    <span class="meta-label">Status:</span>
+                                    <span class="meta-value">Learning & Building</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-pre-title">My Tech Stack</span>
+                    <h2 class="section-title">Skills & Technologies</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- HTML5 -->
+                    <div class="skill-card glass-card scroll-reveal">
+                        <div class="skill-glow" style="--skill-color: #E34F26;"></div>
+                        <div class="skill-content">
+                            <div class="skill-icon" style="color: #E34F26;">
+                                <i class="fa-brands fa-html5"></i>
+                            </div>
+                            <h3 class="skill-name">HTML5</h3>
+                            <p class="skill-level">Structure & Semantics</p>
+                        </div>
+                    </div>
+
+                    <!-- CSS3 -->
+                    <div class="skill-card glass-card scroll-reveal">
+                        <div class="skill-glow" style="--skill-color: #1572B6;"></div>
+                        <div class="skill-content">
+                            <div class="skill-icon" style="color: #1572B6;">
+                                <i class="fa-brands fa-css3-alt"></i>
+                            </div>
+                            <h3 class="skill-name">CSS3</h3>
+                            <p class="skill-level">Styling & Responsive Layouts</p>
+                        </div>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="skill-card glass-card scroll-reveal">
+                        <div class="skill-glow" style="--skill-color: #F7DF1E;"></div>
+                        <div class="skill-content">
+                            <div class="skill-icon" style="color: #F7DF1E;">
+                                <i class="fa-brands fa-js"></i>
+                            </div>
+                            <h3 class="skill-name">JavaScript</h3>
+                            <p class="skill-level">Interactivity & Core Logic</p>
+                        </div>
+                    </div>
+
+                    <!-- Python -->
+                    <div class="skill-card glass-card scroll-reveal">
+                        <div class="skill-glow" style="--skill-color: #3776AB;"></div>
+                        <div class="skill-content">
+                            <div class="skill-icon" style="color: #3776AB;">
+                                <i class="fa-brands fa-python"></i>
+                            </div>
+                            <h3 class="skill-name">Python</h3>
+                            <p class="skill-level">AI & Logic Programming</p>
+                        </div>
+                    </div>
+
+                    <!-- SQL -->
+                    <div class="skill-card glass-card scroll-reveal">
+                        <div class="skill-glow" style="--skill-color: #00758F;"></div>
+                        <div class="skill-content">
+                            <div class="skill-icon" style="color: #00758F;">
+                                <i class="fa-solid fa-database"></i>
+                            </div>
+                            <h3 class="skill-name">SQL</h3>
+                            <p class="skill-level">Database Queries & Structures</p>
+                        </div>
+                    </div>
+
+                    <!-- Git -->
+                    <div class="skill-card glass-card scroll-reveal">
+                        <div class="skill-glow" style="--skill-color: #F05032;"></div>
+                        <div class="skill-content">
+                            <div class="skill-icon" style="color: #F05032;">
+                                <i class="fa-brands fa-git-alt"></i>
+                            </div>
+                            <h3 class="skill-name">Git</h3>
+                            <p class="skill-level">Version Control</p>
+                        </div>
+                    </div>
+
+                    <!-- GitHub -->
+                    <div class="skill-card glass-card scroll-reveal">
+                        <div class="skill-glow" style="--skill-color: #FFFFFF;"></div>
+                        <div class="skill-content">
+                            <div class="skill-icon" style="color: #F8FAFC;">
+                                <i class="fa-brands fa-github"></i>
+                            </div>
+                            <h3 class="skill-name">GitHub</h3>
+                            <p class="skill-level">Collaboration & Hosting</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-pre-title">Academic Journey</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-dot-wrapper">
+                            <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-glow"></div>
+                            <span class="timeline-date">Currently Studying – First Year</span>
+                            <h3 class="timeline-title">Diploma in AI & ML</h3>
+                            <h4 class="timeline-subtitle">Pydah Polytechnic College</h4>
+                            <p class="timeline-details">
+                                Building a strong foundation in Computer Science, Artificial Intelligence, Machine Learning algorithms, and programming concepts.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-dot-wrapper">
+                            <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-glow"></div>
+                            <span class="timeline-date">Completed SSC</span>
+                            <h3 class="timeline-title">Secondary School Certificate (10th)</h3>
+                            <h4 class="timeline-subtitle">ZP High School, Sanapalli Lanka</h4>
+                            <p class="timeline-details">
+                                Completed high school education with a focus on core subjects, paving the way for specialized studies in engineering and computer sciences.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-pre-title">Get In Touch</span>
+                    <h2 class="section-title">Contact</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-info scroll-reveal">
+                        <!-- Phone -->
+                        <div class="info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-details">
+                                <h3>Phone</h3>
+                                <a href="tel:7659877924">7659877924</a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="info-details">
+                                <h3>Email</h3>
+                                <a href="mailto:knani4788@gmail.com">knani4788@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div class="info-card glass-card socials-info-card">
+                            <div class="info-details">
+                                <h3>Connect Online</h3>
+                                <div class="social-links-grid">
+                                    <a href="https://github.com/" target="_blank" class="social-btn" aria-label="GitHub">
+                                        <i class="fa-brands fa-github"></i>
+                                    </a>
+                                    <a href="https://linkedin.com/" target="_blank" class="social-btn" aria-label="LinkedIn">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass-card scroll-reveal">
+                        <div class="form-glow"></div>
+                        <form id="contact-form" novalidate>
+                            <h3 class="form-title">Send a Message</h3>
+                            
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                                </div>
+                                <span class="error-msg" id="name-error">Please enter your name</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope input-icon"></i>
+                                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                                </div>
+                                <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-comment input-icon message-icon"></i>
+                                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                                </div>
+                                <span class="error-msg" id="message-error">Please write a message</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span class="btn-glow"></span>
+                                <span class="btn-text">Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+
+                            <!-- Form Status Message -->
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <h2 class="footer-name">Kadali Harsha Kumar</h2>
+            <p class="footer-tagline">Learning • Building • Growing</p>
+            <div class="footer-socials">
+                <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+            <p class="footer-copyright">&copy; 2026 All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scroll-to-top" class="scroll-to-top-btn" aria-label="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
